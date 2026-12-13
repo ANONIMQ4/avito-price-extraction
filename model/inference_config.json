@@ -1,0 +1,14 @@
+{
+  "model": "ai-forever/ruRoberta-large",
+  "revision": "5192d064ca6ac67c14c40e017ce41612e010f05f",
+  "epoch": 3,
+  "max_length": 512,
+  "stride": 64,
+  "max_span": 24,
+  "thresholds": {
+    "Goods": -1.09375,
+    "Realty": 0.6875,
+    "Services": 2.0625,
+    "Transport": -1.46875
+  }
+}
